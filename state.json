@@ -3443,7 +3443,7 @@
    "lastAlert": "2026-11-25T20:13:06.070Z"
   },
   "16021338161500": {
-   "title": "Pokemon Aura Seeker Booster Box (M7)(Japansk)(30st Boosters)",
+   "title": "Pokemon Aura Seeker Booster Box (m7)(Japansk)(30st Boosters)",
    "inStock": true,
    "price": 1195,
    "url": "https://dragonslair.se/products/pokemon-aura-seeker-booster-box-m7japansk-copy",
@@ -3508,8 +3508,8 @@
   },
   "16046676148572": {
    "title": "Pokémon TCG Aura Seeker Booster Pack (Japansk)(m7)",
-   "inStock": false,
-   "price": 30,
+   "inStock": true,
+   "price": 39,
    "url": "https://dragonslair.se/products/pokemon-tcg-aura-seeker-booster-pack-japanskm7",
    "firstSeen": "2026-12-03T14:26:39.816Z",
    "lastAlert": "2026-12-03T14:26:39.816Z"

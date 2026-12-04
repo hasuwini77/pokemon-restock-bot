@@ -9,10 +9,11 @@
   },
   "746891": {
    "title": "Pokemon TCG: Munikis Zero M3 Booster - Japansk",
-   "inStock": false,
+   "inStock": true,
    "price": 75,
    "url": "https://www.sfbok.se/sv/spel/samlarkortspel-tcg-ccg/pokemon-trading-card-game/746891/pokemon-tcg-munikis-zero-m3-booster-japansk",
-   "firstSeen": "2026-11-03T12:32:01.184Z"
+   "firstSeen": "2026-11-03T12:32:01.184Z",
+   "lastAlert": "2026-12-04T09:42:05.404Z"
   },
   "746892": {
    "title": "Pokemon TCG: Symphonia M1S Booster - Japansk",

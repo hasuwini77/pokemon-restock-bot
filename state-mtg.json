@@ -999,10 +999,11 @@
   },
   "15553899331932": {
    "title": "Magic the Gathering - The Lord of the Rings: Tales of Middle-earth Bundle: Gift Edition",
-   "inStock": false,
-   "price": 3995,
+   "inStock": true,
+   "price": 5995,
    "url": "https://dragonslair.se/products/magic-the-gathering-the-lord-of-the-rings-tales-of-middle-earth-bundl-magic-the-gathering",
-   "firstSeen": "2026-11-03T13:19:13.179Z"
+   "firstSeen": "2026-11-03T13:19:13.179Z",
+   "lastAlert": "2026-12-05T11:46:50.208Z"
   },
   "15553899266396": {
    "title": "March of the Machine: The Aftermath Bundle: Epilogue Edition",

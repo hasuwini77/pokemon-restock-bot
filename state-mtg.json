@@ -604,10 +604,11 @@
   },
   "15554529067356": {
    "title": "Magic The Gathering: Secrets of Strixhaven Bundle",
-   "inStock": false,
-   "price": 695,
+   "inStock": true,
+   "price": 745,
    "url": "https://dragonslair.se/products/magic-the-gathering-secrets-of-strixhaven-bundle-magic-the-gathering",
-   "firstSeen": "2026-11-03T13:19:13.179Z"
+   "firstSeen": "2026-11-03T13:19:13.179Z",
+   "lastAlert": "2026-12-15T10:37:09.396Z"
   },
   "15554526314844": {
    "title": "Magic The Gathering: Secrets of Strixhaven Collector Booster Display (12)",

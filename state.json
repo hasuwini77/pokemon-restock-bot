@@ -3564,11 +3564,19 @@
   },
   "16094303027548": {
    "title": "Pokémon TCG - Lost Abyss Japanese Pokemon Booster (s11)",
-   "inStock": false,
-   "price": 39,
+   "inStock": true,
+   "price": 139,
    "url": "https://dragonslair.se/products/pokemon-tcg-lost-abyss-japanese-pokemon-booster-s11",
    "firstSeen": "2026-12-17T11:57:18.876Z",
    "lastAlert": "2026-12-17T11:57:18.876Z"
+  },
+  "16094369448284": {
+   "title": "Pokémon TCG - Pokemon Lost Abyss Booster Box (s11)(Japansk)",
+   "inStock": false,
+   "price": 139,
+   "url": "https://dragonslair.se/products/pokemon-tcg-pokemon-lost-abyss-booster-box-s11japansk",
+   "firstSeen": "2026-12-17T12:07:04.012Z",
+   "lastAlert": "2026-12-17T12:07:04.012Z"
   }
  },
  "Webhallen": {

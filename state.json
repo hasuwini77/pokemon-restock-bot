@@ -3618,11 +3618,19 @@
   },
   "16095284199772": {
    "title": "Pokémon Sword & Shield: Jet Black Geist Booster Pack (5 Kort) (Japan)(s6K)",
-   "inStock": false,
-   "price": 49,
+   "inStock": true,
+   "price": 89,
    "url": "https://dragonslair.se/products/pokemon-sword-shield-jet-black-geist-booster-pack-5-kort-japans6k",
    "firstSeen": "2026-12-17T15:33:39.073Z",
    "lastAlert": "2026-12-17T15:33:39.073Z"
+  },
+  "16095289344348": {
+   "title": "Pokémon Sword & Shield: Incandescent Arcana Booster (Japansk)(s11a)",
+   "inStock": true,
+   "price": 79,
+   "url": "https://dragonslair.se/products/pokemon-sword-shield-incandescent-arcana-booster-japansks11a",
+   "firstSeen": "2026-12-17T15:43:25.405Z",
+   "lastAlert": "2026-12-17T15:43:25.405Z"
   }
  },
  "Webhallen": {

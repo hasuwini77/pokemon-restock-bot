@@ -2035,11 +2035,12 @@
    "firstSeen": "2026-11-03T12:32:06.664Z"
   },
   "15554320793948": {
-   "title": "Pokémon TCG - Mask of Change Booster Japansk",
-   "inStock": false,
-   "price": 50,
+   "title": "Pokémon TCG - Mask of Change Booster Japansk (sv6)",
+   "inStock": true,
+   "price": 39,
    "url": "https://dragonslair.se/products/pokemon-tcg-mask-of-change-booster-japansk-pokemon",
-   "firstSeen": "2026-11-03T12:32:06.664Z"
+   "firstSeen": "2026-11-03T12:32:06.664Z",
+   "lastAlert": "2026-12-17T11:47:24.128Z"
   },
   "15554320466268": {
    "title": "Pokémon TCG - Stellar Miracle Booster  Japansk",
@@ -3552,6 +3553,14 @@
    "url": "https://dragonslair.se/products/pokemon-scarlet-violet-night-wanderer-box-japansk-sv6a",
    "firstSeen": "2026-12-17T11:18:10.414Z",
    "lastAlert": "2026-12-17T11:18:10.414Z"
+  },
+  "16094263935324": {
+   "title": "Pokémon Mask of Change Booster Box (SV6) (Japansk)",
+   "inStock": true,
+   "price": 1149,
+   "url": "https://dragonslair.se/products/pokemon-mask-of-change-booster-box-sv6-japansk",
+   "firstSeen": "2026-12-17T11:47:24.128Z",
+   "lastAlert": "2026-12-17T11:47:24.128Z"
   }
  },
  "Webhallen": {

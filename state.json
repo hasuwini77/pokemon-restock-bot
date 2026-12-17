@@ -3599,11 +3599,19 @@
   },
   "16095246549340": {
    "title": "Pokémon TCG - Paradigm Trigger Booster Box (s12) (Japansk)",
-   "inStock": false,
-   "price": 1395,
+   "inStock": true,
+   "price": 2039,
    "url": "https://dragonslair.se/products/pokemon-tcg-paradigm-trigger-booster-box-s12-japansk",
    "firstSeen": "2026-12-17T15:03:53.538Z",
    "lastAlert": "2026-12-17T15:03:53.538Z"
+  },
+  "16095258739036": {
+   "title": "Pokémon TCG - Paradigm Trigger Booster (s12) (Japansk)",
+   "inStock": true,
+   "price": 69,
+   "url": "https://dragonslair.se/products/pokemon-tcg-paradigm-trigger-booster-s12-japansk",
+   "firstSeen": "2026-12-17T15:13:57.408Z",
+   "lastAlert": "2026-12-17T15:13:57.408Z"
   }
  },
  "Webhallen": {

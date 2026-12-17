@@ -3627,10 +3627,18 @@
   "16095289344348": {
    "title": "Pokémon Sword & Shield: Incandescent Arcana Booster (Japansk)(s11a)",
    "inStock": true,
-   "price": 79,
+   "price": 75,
    "url": "https://dragonslair.se/products/pokemon-sword-shield-incandescent-arcana-booster-japansks11a",
    "firstSeen": "2026-12-17T15:43:25.405Z",
    "lastAlert": "2026-12-17T15:43:25.405Z"
+  },
+  "16095293538652": {
+   "title": "Pokémon Sword & Shield: Battle Region Booster (s9a)",
+   "inStock": false,
+   "price": 75,
+   "url": "https://dragonslair.se/products/pokemon-sword-shield-battle-region-booster-s9a",
+   "firstSeen": "2026-12-17T15:53:05.970Z",
+   "lastAlert": "2026-12-17T15:53:05.970Z"
   }
  },
  "Webhallen": {

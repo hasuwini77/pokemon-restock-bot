@@ -602,9 +602,10 @@
   "15554371158364": {
    "title": "Pokémon TCG - Raging Surf Booster Japansk",
    "inStock": true,
-   "price": 55,
+   "price": 45,
    "url": "https://dragonslair.se/products/pokemon-tcg-raging-surf-booster-japansk-pokemon",
-   "firstSeen": "2026-11-03T12:32:06.664Z"
+   "firstSeen": "2026-11-03T12:32:06.664Z",
+   "lastAlert": "2026-12-17T12:26:41.612Z"
   },
   "15944501854556": {
    "title": "Pokémon Sword & Shield - Primordial Arts: Torrent (CS3bC) Jumbo Booster (25 kort) - KINESISK [BLASTOISE]",
@@ -2116,10 +2117,11 @@
   },
   "15554256601436": {
    "title": "Pokémon TCG: Scarlet & Violet: Clay Burst Booster (Japansk)",
-   "inStock": false,
-   "price": 65,
+   "inStock": true,
+   "price": 39,
    "url": "https://dragonslair.se/products/pokemon-tcg-scarlet-violet-clay-burst-booster-japansk-pokemon",
-   "firstSeen": "2026-11-03T12:32:06.664Z"
+   "firstSeen": "2026-11-03T12:32:06.664Z",
+   "lastAlert": "2026-12-17T12:26:41.612Z"
   },
   "15554253881692": {
    "title": "Pokemon TCG: Scarlet & Violet - Prismatic Evolutions Booster Bundle",
@@ -3580,8 +3582,8 @@
   },
   "16094390059356": {
    "title": "Pokémon TCG - Scarlet & Violet: Clay Burst Booster Box (Japansk) (sv2D)",
-   "inStock": false,
-   "price": 4449,
+   "inStock": true,
+   "price": 1149,
    "url": "https://dragonslair.se/products/pokemon-tcg-scarlet-violet-clay-burst-booster-box-japansk-sv2d",
    "firstSeen": "2026-12-17T12:16:49.580Z",
    "lastAlert": "2026-12-17T12:16:49.580Z"

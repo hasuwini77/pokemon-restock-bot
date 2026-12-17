@@ -2046,10 +2046,11 @@
   },
   "15554320466268": {
    "title": "Pokémon TCG - Stellar Miracle Booster  Japansk",
-   "inStock": false,
-   "price": 50,
+   "inStock": true,
+   "price": 39,
    "url": "https://dragonslair.se/products/pokemon-tcg-stellar-miracle-booster-japansk-pokemon",
-   "firstSeen": "2026-11-03T12:32:06.664Z"
+   "firstSeen": "2026-11-03T12:32:06.664Z",
+   "lastAlert": "2026-12-17T15:23:42.698Z"
   },
   "15554287829340": {
    "title": "Pokémon TCG: Hop's Zacian ex Box",
@@ -2266,10 +2267,11 @@
   },
   "15554218787164": {
    "title": "Pokémon TCG - Violet EX Booster Japansk",
-   "inStock": false,
-   "price": 50,
+   "inStock": true,
+   "price": 49,
    "url": "https://dragonslair.se/products/pokemon-tcg-violet-ex-booster-japansk-pokemon",
-   "firstSeen": "2026-11-03T12:32:06.664Z"
+   "firstSeen": "2026-11-03T12:32:06.664Z",
+   "lastAlert": "2026-12-17T15:23:42.698Z"
   },
   "15554202108252": {
    "title": "Stellar Crown Elite Trainer Box Pokemon",

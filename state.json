@@ -1654,11 +1654,12 @@
    "firstSeen": "2026-11-03T12:32:06.664Z"
   },
   "15554447540572": {
-   "title": "Pokémon TCG - Paradise Dragona Booster Japansk",
-   "inStock": false,
-   "price": 59,
+   "title": "Pokémon TCG - Paradise Dragona Booster Japansk (SV7a)",
+   "inStock": true,
+   "price": 49,
    "url": "https://dragonslair.se/products/pokemon-tcg-paradise-dragona-booster-japansk-pokemon",
-   "firstSeen": "2026-11-03T12:32:06.664Z"
+   "firstSeen": "2026-11-03T12:32:06.664Z",
+   "lastAlert": "2026-12-17T14:44:14.980Z"
   },
   "15554439971164": {
    "title": "Pokémon TCG - Mega Latias ex Box",

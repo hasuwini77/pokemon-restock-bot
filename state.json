@@ -540,9 +540,10 @@
   "15554320859484": {
    "title": "Pokémon TCG - Night Wanderer Booster Japansk",
    "inStock": true,
-   "price": 79,
+   "price": 39,
    "url": "https://dragonslair.se/products/pokemon-tcg-night-wanderer-booster-japansk-pokemon",
-   "firstSeen": "2026-11-03T12:32:06.664Z"
+   "firstSeen": "2026-11-03T12:32:06.664Z",
+   "lastAlert": "2026-12-17T11:27:49.716Z"
   },
   "15554072576348": {
    "title": "Pokémon TCG: Scarlet & Violet - Cyber Judge Booster Japansk(sv5m)",
@@ -3546,8 +3547,8 @@
   },
   "16094214652252": {
    "title": "Pokemon Scarlet & Violet: Night Wanderer Box (Japansk) (sv6a)",
-   "inStock": false,
-   "price": 795,
+   "inStock": true,
+   "price": 1149,
    "url": "https://dragonslair.se/products/pokemon-scarlet-violet-night-wanderer-box-japansk-sv6a",
    "firstSeen": "2026-12-17T11:18:10.414Z",
    "lastAlert": "2026-12-17T11:18:10.414Z"

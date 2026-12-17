@@ -988,9 +988,10 @@
   "15554371125596": {
    "title": "Pokémon TCG - Triplet Beat Booster Japansk",
    "inStock": true,
-   "price": 89,
+   "price": 65,
    "url": "https://dragonslair.se/products/pokemon-tcg-triplet-beat-booster-japansk-pokemon",
-   "firstSeen": "2026-11-03T12:32:06.664Z"
+   "firstSeen": "2026-11-03T12:32:06.664Z",
+   "lastAlert": "2026-12-17T15:33:39.073Z"
   },
   "15553867383132": {
    "title": "Pokémon TCG: Scarlet & Violet Expansion Pack Snow Hazard  Japansk Booster",
@@ -3614,6 +3615,14 @@
    "url": "https://dragonslair.se/products/pokemon-tcg-paradigm-trigger-booster-s12-japansk",
    "firstSeen": "2026-12-17T15:13:57.408Z",
    "lastAlert": "2026-12-17T15:13:57.408Z"
+  },
+  "16095284199772": {
+   "title": "Pokémon Sword & Shield: Jet Black Geist Booster Pack (5 Kort) (Japan)(s6K)",
+   "inStock": false,
+   "price": 49,
+   "url": "https://dragonslair.se/products/pokemon-sword-shield-jet-black-geist-booster-pack-5-kort-japans6k",
+   "firstSeen": "2026-12-17T15:33:39.073Z",
+   "lastAlert": "2026-12-17T15:33:39.073Z"
   }
  },
  "Webhallen": {

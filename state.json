@@ -3572,11 +3572,19 @@
   },
   "16094369448284": {
    "title": "Pokémon TCG - Pokemon Lost Abyss Booster Box (s11)(Japansk)",
-   "inStock": false,
-   "price": 139,
+   "inStock": true,
+   "price": 4449,
    "url": "https://dragonslair.se/products/pokemon-tcg-pokemon-lost-abyss-booster-box-s11japansk",
    "firstSeen": "2026-12-17T12:07:04.012Z",
    "lastAlert": "2026-12-17T12:07:04.012Z"
+  },
+  "16094390059356": {
+   "title": "Pokémon TCG - Scarlet & Violet: Clay Burst Booster Box (Japansk) (sv2D)",
+   "inStock": false,
+   "price": 4449,
+   "url": "https://dragonslair.se/products/pokemon-tcg-scarlet-violet-clay-burst-booster-box-japansk-sv2d",
+   "firstSeen": "2026-12-17T12:16:49.580Z",
+   "lastAlert": "2026-12-17T12:16:49.580Z"
   }
  },
  "Webhallen": {

@@ -124,11 +124,11 @@
  "Dragon's Lair": {
   "15668627964252": {
    "title": "Pokémon TCG: Mega Evolution - Pitch Black Elite Trainer Box (Max 1 per kund)",
-   "inStock": false,
+   "inStock": true,
    "price": 995,
    "url": "https://dragonslair.se/products/pokemon-tcg-mega-evolution-pitch-black-elite-trainer-box-max-1-per-kund",
    "firstSeen": "2026-11-03T12:32:06.664Z",
-   "lastAlert": "2026-12-11T17:47:17.224Z"
+   "lastAlert": "2026-12-18T10:38:25.178Z"
   },
   "15853583663452": {
    "title": "Pokémon TCG - Pokemon 30th Celebration Booster (Japansk) (m6a)",
@@ -1416,11 +1416,11 @@
   },
   "15940287496540": {
    "title": "Pokémon TCG: Mega Evolution - Delta Reign Booster (Max 12 per person)",
-   "inStock": false,
+   "inStock": true,
    "price": 79,
    "url": "https://dragonslair.se/products/pokemon-tcg-mega-evolution-delta-reign-booster",
    "firstSeen": "2026-11-03T12:32:06.664Z",
-   "lastAlert": "2026-12-09T15:40:50.356Z"
+   "lastAlert": "2026-12-18T10:38:25.178Z"
   },
   "15922872549724": {
    "title": "Pokémon TCG: Mega Evolution - Delta Reign Booster Display (36 Booster) Max 1st per kund",

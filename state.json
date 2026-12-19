@@ -1785,10 +1785,11 @@
   },
   "15554401993052": {
    "title": "Pokémon TCG - Sword & Shield 11 Lost Origin Elite Trainers Box",
-   "inStock": false,
-   "price": 1595,
+   "inStock": true,
+   "price": 2795,
    "url": "https://dragonslair.se/products/pokemon-tcg-sword-shield-11-lost-origin-elite-trainers-box-pokemon",
-   "firstSeen": "2026-11-03T12:32:06.664Z"
+   "firstSeen": "2026-11-03T12:32:06.664Z",
+   "lastAlert": "2026-12-19T13:04:48.324Z"
   },
   "15554395767132": {
    "title": "Pokemon SV10.5 - Black Bolt & White Flare - Black Bolt Elite Trainer Box (MAX 1 per kund)",
@@ -2170,10 +2171,11 @@
   },
   "15554243395932": {
    "title": "Pokémon TCG - Sword & Shield  Brilliant Stars Elite Trainer Box",
-   "inStock": false,
-   "price": 1595,
+   "inStock": true,
+   "price": 2595,
    "url": "https://dragonslair.se/products/pokemon-tcg-sword-shield-brilliant-stars-elite-trainer-box-pokemon",
-   "firstSeen": "2026-11-03T12:32:06.664Z"
+   "firstSeen": "2026-11-03T12:32:06.664Z",
+   "lastAlert": "2026-12-19T13:04:48.324Z"
   },
   "15554242707804": {
    "title": "Pokémon TCG - Sword & Shield  Astral Radiance Elite Trainer Box",

@@ -2131,10 +2131,11 @@
   },
   "15554253881692": {
    "title": "Pokemon TCG: Scarlet & Violet - Prismatic Evolutions Booster Bundle",
-   "inStock": false,
-   "price": 499,
+   "inStock": true,
+   "price": 1195,
    "url": "https://dragonslair.se/products/pokemon-tcg-scarlet-violet-prismatic-evolutions-booster-bundle-pokemon",
-   "firstSeen": "2026-11-03T12:32:06.664Z"
+   "firstSeen": "2026-11-03T12:32:06.664Z",
+   "lastAlert": "2026-12-22T12:16:41.709Z"
   },
   "15554253652316": {
    "title": "Pokémon TCG: Scarlet & Violet - Prismatic Evolutions Accessory Pouch Special Collection",
